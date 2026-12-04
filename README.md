@@ -11,13 +11,13 @@
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:ahmedmahmoud@gmail.com">
+  <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://codeforces.com/profile/YOUR-HANDLE" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AhmedMahmoud-coder&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ahmedmahmoud-swe&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -57,21 +57,16 @@ const ahmed = {
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[To-Do-List](https://github.com/AhmedMahmoud-coder/To-Do-List)** | Feature-rich mobile app with authentication, social login, and daily task tracking. | `Flutter` `Dart` `Firebase` |
-| **[flutter-Ui-components](https://github.com/AhmedMahmoud-coder/flutter-Ui-components)** | Reusable custom Flutter widgets and modern mobile UI screens. | `Flutter` `Dart` |
-| **[HTML-CSS-Challenges](https://github.com/AhmedMahmoud-coder/HTML-CSS-Challenges)** | Responsive layouts, UI clones, and front-end challenges. | `HTML5` `CSS3` `Flexbox` |
+| **[To-Do-List](https://github.com/ahmedmahmoud-swe/To-Do-List)** | Feature-rich mobile app with authentication, social login, and daily task tracking. | `Flutter` `Dart` `Firebase` |
+| **[flutter-Ui-components](https://github.com/ahmedmahmoud-swe/flutter-Ui-components)** | Reusable custom Flutter widgets and modern mobile UI screens. | `Flutter` `Dart` |
+| **[HTML-CSS-Challenges](https://github.com/ahmedmahmoud-swe/HTML-CSS-Challenges)** | Responsive layouts, UI clones, and front-end challenges. | `HTML5` `CSS3` `Flexbox` |
 
 ---
 
 ### 📊 GitHub Activity & Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AhmedMahmoud-coder&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/AhmedMahmoud-coder?style=for-the-badge&logo=github&color=38BDF8" />
-  <img src="https://img.shields.io/github/stars/AhmedMahmoud-coder?affiliations=OWNER&style=for-the-badge&logo=github&color=F59E0B" />
+  <img src="https://streak-stats.demolab.com?user=ahmedmahmoud-swe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <!-- Footer Banner -->
