@@ -1,5 +1,5 @@
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:38BDF8&height=200&section=header&text=Ahmed%20Mahmoud&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20Full-Stack%20Web%20%26%20Flutter%20Developer&descAlignY=62&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:38BDF8&height=200&section=header&text=Ahmed%20Mahmoud&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20-%20Full-Stack%20Web%20and%20Flutter%20Developer&descAlignY=62&descSize=16" />
 
 <!-- Animated Subtitle -->
 <p align="center">
