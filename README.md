@@ -7,7 +7,7 @@
 - 🔭 Currently building **Full-Stack Web Apps** & **Flutter Mobile Apps**
 - 🌱 Constantly improving my skills in **Problem Solving (C++)** and modern development
 - 💬 Ask me about **HTML, CSS, Bootstrap, JS, PHP, MySQL, Flutter, Dart**
-- 📫 Reach me at: **your.email@example.com**
+- 📫 Reach me at: **ahmedmahmoud8v@gmail.com**
 
 ---
 
@@ -19,7 +19,13 @@
 ---
 
 ### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AhmedMahmoud-coder&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedMahmoud-coder&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://streak-stats.demolab.com?user=AhmedMahmoud-coder&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/AhmedMahmoud-coder?style=for-the-badge&logo=github&color=38BDF8" />
+  <img src="https://img.shields.io/github/stars/AhmedMahmoud-coder?affiliations=OWNER&style=for-the-badge&logo=github&color=F59E0B" />
+  <img src="https://komarev.com/ghpvc/?username=AhmedMahmoud-coder&style=for-the-badge&color=7952B3" />
 </p>
